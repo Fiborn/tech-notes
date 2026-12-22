@@ -24,7 +24,6 @@ tech-notes/
 ├── templates/post-template.md  模板，复制这个开始写
 └── scripts/build_index.py      校验 + 刷新索引表
 ```
- `posts/作者/日期-主题/`。
 
 ## 新增一篇
 
