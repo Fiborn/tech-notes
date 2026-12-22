@@ -54,5 +54,5 @@ tech-notes/
 <!-- index:start -->
 | 日期 | 作者 | 标题 | 标签 |
 |---|---|---|---|
-| — | — | 还没有帖子，第一条等你 | — |
+| 2026-11-18 | 杨程发 | [AIE Shanghai 2026 工程干货总结](posts/munos1233/2026-11-18-aie-shanghai-2026/index.md) | AIE, Agent, Harness, 技术分享 |
 <!-- index:end -->
