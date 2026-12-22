@@ -26,13 +26,11 @@ tech-notes/
 ```
  `posts/作者/日期-主题/`。
 
-## 新增一篇（网页版，写纯文字用这个）
+## 新增一篇
 
 1. 打开 `posts/`，进你自己的目录。第一次写、还没有目录的，按下面「命名规则」新建。
 2. 右上角 `Add file` → `Create new file`。
 3. 文件名填 `2026-12-22-le270-power-debug/index.md`。中间的斜杠**是半角**，输入后前一段会自动变成目录，这就是新建文件夹的方式，GitHub 没有单独的"新建文件夹"按钮。如果斜杠变成了 `、`，先把输入法切到英文。
-4. 内容从 `templates/post-template.md` 整段复制过来，把 front matter 里五项改成这篇的。
-5. 拉到底部，`Create a new branch for this commit` → `Propose new file` → 开 PR。
 
 加图片：进到这篇帖子的文件夹里 → `Add file` → `Upload files` → 拖进去，正文里用 `![](assets/01-xxx.png)` 引用。
 
