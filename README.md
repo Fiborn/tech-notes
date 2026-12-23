@@ -54,5 +54,6 @@ tech-notes/
 <!-- index:start -->
 | 日期 | 作者 | 标题 | 标签 |
 |---|---|---|---|
+| 2026-12-23 | 黄钧渝 | [拾影开发笔记（一）：STM32 控制舵机换机位，什么时候通知电脑拍照？](posts/deep-snow1/2026-12-23-stm32-camera-pan/index.md) | STM32, 舵机, 桌面机器人 |
 | 2026-11-18 | 杨程发 | [AIE Shanghai 2026 工程干货总结](posts/munos1233/2026-11-18-aie-shanghai-2026/index.md) | AIE, Agent, Harness, 技术分享 |
 <!-- index:end -->
